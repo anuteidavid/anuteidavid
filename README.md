@@ -6,6 +6,8 @@ I study Automation at FIESC, USV, in Suceava, Romania. I like building things, l
 
 **[site-mate.ro](https://site-mate-ro.pages.dev)**: maths lessons and practice for students, in Romanian. The code is private, but you can try the site.
 
+**[Bass practice](https://anuteidavid.tech/bass-practice/)**: lessons, timing, fretboard and tabs for five-string bass. The code is [on GitHub](https://github.com/anuteidavid/bass-practice).
+
 ## Contact
 
 - Website: [anuteidavid.tech](http://anuteidavid.tech)
